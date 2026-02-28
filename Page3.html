@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>The Big Question 💖</title>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #4b0082, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  margin: 15px;
+  position: relative;
+}
+
+#yesBtn { background: gold; color: #4b0082; }
+#noBtn { background: crimson; color: white; }
+</style>
+</head>
+
+<body>
+
+<div>
+  <h1>Gunjan ❤️</h1>
+  <h2>Will You Go On a Date With Me? 🌹</h2>
+  <button id="yesBtn">YES 💕</button>
+  <button id="noBtn">NO 😜</button>
+</div>
+
+<script>
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+
+yesBtn.addEventListener("click", () => {
+  confetti({ particleCount: 200, spread: 100 });
+  alert("Yaaay Gunjan! Our love story continues ❤️");
+});
+
+noBtn.addEventListener("mouseover", () => {
+  noBtn.style.position = "absolute";
+  noBtn.style.top = Math.random() * window.innerHeight + "px";
+  noBtn.style.left = Math.random() * window.innerWidth + "px";
+});
+</script>
+
+</body>
+</html>

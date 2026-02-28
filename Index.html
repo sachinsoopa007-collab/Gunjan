@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Gunjan ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at center, #1a002b, #000);
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+}
+
+.stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  animation: moveStars 80s linear infinite;
+  opacity: 0.4;
+}
+
+@keyframes moveStars {
+  from {background-position: 0 0;}
+  to {background-position: 10000px 5000px;}
+}
+
+.glass {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.1);
+  padding: 50px;
+  border-radius: 25px;
+  box-shadow: 0 0 40px rgba(255,215,0,0.6);
+  z-index: 2;
+  animation: fadeIn 3s ease-in-out;
+}
+
+h1 {
+  font-size: 42px;
+  color: gold;
+}
+
+button {
+  padding: 15px 35px;
+  border-radius: 30px;
+  border: none;
+  font-size: 18px;
+  background: gold;
+  color: #1a002b;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+
+<div class="glass">
+  <h1>Gunjan ❤️</h1>
+  <p>You are the most beautiful chapter of my life ✨</p>
+  <button onclick="location.href='page2.html'">Begin Our Story 🌹</button>
+</div>
+
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
